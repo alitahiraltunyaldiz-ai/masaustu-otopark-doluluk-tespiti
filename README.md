@@ -8,8 +8,8 @@ Bu proje, kâğıt üzerine çizilmiş altı park yerini fotoğraftan tespit ede
 
 | Ad soyad | GitHub kullanıcı adı | Projedeki katkı | Pay |
 |---|---|---|---:|
-| İzzet Nezih Yazar | `YZR7q` | Fotoğraf çekimi, otomatik kutu seçimi, perspektif düzeltme ve doluluk tespiti kodu. İki yöntemin test fotoğraflarında çalıştırılması ve sonuçların ortak değerlendirilmesi. | %50 |
-| Ali Tahir Altunyaldız | `alitahiraltunyaldiz-ai` | Otopark düzeneği ve doluluk senaryoları, fotoğraf çekimi, görüntülerin düzenlenmesi ve boş/dolu etiketlerinin hazırlanması. Test çıktılarının gerçek etiketlerle birlikte karşılaştırılması. | %50 |
+| İzzet Nezih Yazar | `YZR7q` | Fotoğraf çekimine katıldı. Park kutularını otomatik seçen, perspektifi düzelten ve arka plan farkı ile Canny yöntemleriyle doluluğu hesaplayan kodu geliştirdi. Test sonuçlarını Ali Tahir ile birlikte değerlendirdi. | %50 |
+| Ali Tahir Altunyaldız | `alitahiraltunyaldiz-ai` | Otopark düzeneğini ve doluluk senaryolarını hazırladı. Fotoğrafları çekip her park yerini boş veya dolu olarak etiketledi. Yazılımın testine katıldı. Arka plan farkı ve Canny yöntemlerinin P1–P6 için verdiği kararları gerçek etiketlerle karşılaştırıp hatalı tespitleri İzzet ile birlikte inceledi. | %50 |
 
 ## Yöntem
 
